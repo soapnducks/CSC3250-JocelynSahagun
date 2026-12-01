@@ -1,4 +1,4 @@
-package lecture21;
+package labs.lecture21;
 
 import java.io.PrintStream;
 import java.util.Iterator;

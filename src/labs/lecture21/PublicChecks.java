@@ -1,4 +1,4 @@
-package lecture21;
+package labs.lecture21;
 
 import java.io.ByteArrayOutputStream;
 import java.io.PrintStream;

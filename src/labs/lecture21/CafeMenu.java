@@ -1,4 +1,4 @@
-package lecture21;
+package labs.lecture21;
 
 import java.util.Iterator;
 import java.util.LinkedHashMap;
